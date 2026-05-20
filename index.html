@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="float-balloon balloon-1"></div>
+    <div class="float-balloon balloon-2"></div>
+    <div class="float-balloon balloon-3"></div>
+
+    <div class="card">
+        <div class="hero-icon">🌟</div>
+        <h1>Welcome Back!</h1>
+        <p>Sign in to your account to continue.</p>
+        <form action="/login" method="post">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <div class="remember-row">
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember">Remember me</label>
+            </div>
+
+            <button type="submit">Sign In</button>
+        </form>
+    </div>
+
+    <script>
+        const form = document.querySelector('form');
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+            window.location.href = 'loggedin.html';
+        });
+    </script>
+</body>
+</html>
